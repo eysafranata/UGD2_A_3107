@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Membuat background diagonal split 3 warna sesuai UI */
+    background: linear-gradient(105deg, #335c67 38%, #e09f3e 38%, #e09f3e 55%, #9e2a2b 55%);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5rem;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+.home-icon {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.home-icon img {
+    width: 25px;
+    height: 25px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.contact-btn {
+    background-color: white;
+    color: black !important;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 800 !important;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    flex: 1;
+    margin-top: 80px; /* Offset for navbar */
+    padding: 0 5rem;
+}
+
+.left-panel {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 2rem;
+}
+
+.right-panel {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 5rem;
+}
+
+/* Typography & Elements */
+.greeting {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icons a {
+    background: white;
+    color: black;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Profile Image */
+.profile-img {
+    max-width: 280px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Page Specific Content Containers */
+.content-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    width: 100%;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+input, textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    color: white;
+    padding: 10px 0;
+    font-size: 1rem;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #ddd;
+}
+
+.submit-btn {
+    background: white;
+    color: black;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+/* --- UI UX KARTU PORTFOLIO --- */
+
+.portfolio-wrapper {
+    width: 100%;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card {
+    background-color: rgba(255, 255, 255, 0.15); /* Membuat efek transparan tipis */
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+/* Efek sedikit terangkat saat kartu disentuh kursor */
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-box {
+    background-color: #335c67; /* Latar gelap area foto */
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img-box img {
+    height: 100px;
+    width: 100px;
+    object-fit: cover; /* Menjaga agar gambar kotak dan tidak gepeng */
+    border-radius: 8px;
+}
+
+.card-content {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.card-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    margin-bottom: 1.2rem;
+    flex-grow: 1; /* Mendorong tombol selalu ke paling bawah */
+}
+
+.card-buttons {
+    display: flex;
+    gap: 0.8rem;
+}
+
+/* Desain Button LIVE & CODE */
+.btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    background: transparent;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none; /* Menghilangkan garis bawah khas link */
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+/* Berubah warna saat disentuh kursor */
+.btn-outline:hover {
+    background: white;
+    color: #e13b36; /* Tulisan berubah jadi merah sesuai tema UI */
+    border-color: white;
+}
+/* --- KODE UNTUK MEMBUAT KARTU MENJADI GRID 2x2 --- */
+.portfolio-wrapper {
+    width: 100%;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Membagi jadi 2 kolom sama besar */
+    gap: 1rem; /* Jarak antar kartu */
+    width: 100%;
+}
+
+.project-card {
+    background-color: rgba(255, 255, 255, 0.1); /* Latar transparan kemerahan sesuai foto */
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bagian Atas Kartu (Warna Gelap & Foto) */
+.card-img-box {
+    background-color: #0f172a; /* Warna gelap di bagian foto sesuai contoh */
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img-box img {
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+}
+
+/* Bagian Bawah Kartu (Teks & Tombol) */
+.card-content {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+.card-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.75rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+/* Tata Letak Tombol LIVE & CODE */
+.card-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+    padding: 4px 15px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #e13b36;
+}
+/* --- UI UX KARTU SKILLS --- */
+
+.skills-wrapper {
+    width: 100%;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-title {
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Membuat grid 4 kolom dengan ukuran sama rata */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 1rem; /* Jarak antar kotak */
+}
+
+/* Kotak utama transparan */
+.skill-card {
+    background-color: rgba(0, 0, 0, 0.15); /* Membuat efek transparan gelap seperti di gambar */
+    border-radius: 12px;
+    padding: 1.2rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+/* Efek sedikit naik saat disentuh mouse */
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Kotak putih untuk icon */
+.skill-icon-box {
+    background-color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Mengatur ukuran icon agar pas di dalam kotak putih */
+.skill-icon-box img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Teks nama skill */
+.skill-name {
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+}
